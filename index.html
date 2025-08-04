@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Malla Medicina UA</title>
   <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script> <!-- ✅ Carga el script de forma segura -->
 </head>
 <body>
   <h1>Malla Medicina UA</h1>
@@ -21,19 +22,5 @@
 
   <!-- Contenedor principal de la malla -->
   <div id="malla" class="malla-container"></div>
-
-  <!-- Script principal -->
-  <script src="script.js"></script>
-
-  <!-- Solo dejamos UNA función window.onload -->
-  <script>
-    window.onload = () => {
-      cargarMalla(); // Carga la malla
-      const modoOscuro = localStorage.getItem("modoOscuro");
-      if (modoOscuro === "true") {
-        document.body.classList.add("oscuro");
-      }
-    };
-  </script>
 </body>
 </html>
