@@ -44,15 +44,15 @@ const ramosPorSemestre = {
     { id: 32, nombre: "Medicina interna", creditos: 7.5, prerequisitos: [19, 20, 21, 22, 24] },
     { id: 33, nombre: "Electivo de ética", creditos: 3, prerequisitos: [] }
   ],
-  "Semestre 7": [
+   "Semestre 7": [
     { id: 34, nombre: "Salud comunitaria y familiar III", creditos: 6, prerequisitos: [28] },
-    { id: 35, nombre: "Especialidades quirúrgicas", creditos: 17, prerequisitos: [25, 29, 30] },
+    { id: 39, nombre: "Pediatría y cirugía infantil", creditos: 16, prerequisitos: [25, 29, 30] },
     { id: 36, nombre: "Geriatría", creditos: 4, prerequisitos: [25, 29, 30] },
     { id: 37, nombre: "Bioética", creditos: 3, prerequisitos: [] }
   ],
   "Semestre 8": [
     { id: 38, nombre: "Salud comunitaria y familiar IV", creditos: 6, prerequisitos: [34] },
-    { id: 39, nombre: "Pediatría y cirugía infantil", creditos: 16, prerequisitos: [25, 29, 30] },
+    { id: 35, nombre: "Especialidades quirúrgicas", creditos: 17, prerequisitos: [25, 29, 30] },
     { id: 40, nombre: "Oncología y cuidados paliativos", creditos: 4, prerequisitos: [35, 36] },
     { id: 41, nombre: "Razonamiento e integración clínica", creditos: 4, prerequisitos: [34, 35, 36, 37] }
   ],
